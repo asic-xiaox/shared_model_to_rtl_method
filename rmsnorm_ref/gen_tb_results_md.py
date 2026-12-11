@@ -33,7 +33,6 @@ def main() -> None:
     lines.append("HW numeric model vs public textbook RMSNorm. No cycle timing — error only.")
     lines.append("")
     lines.append(f"- $D = {D_DEFAULT}$, lanes $= 128$, $\\epsilon = {EPS}$")
-    lines.append("- Path: `D:\\申请材料\\endeavor\\rmsnorm_ref\\`")
     lines.append("")
     lines.append("## Formulas")
     lines.append("")
